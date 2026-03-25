@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "anotalk-mobile",
+    "slug": "anotalk-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/splashImage.png",
+    "scheme": "anotalkmobile",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/splashImage.png",
+        "backgroundImage": "./assets/images/splashImage.png",
+        "monochromeImage": "./assets/images/splashImage.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ifreebuddy.anotalkmobile"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/splashImage.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splashImage.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c198e961-1c75-4748-87c2-a54cfb478091"
+      }
+    }
+  }
+}
