@@ -1,6 +1,6 @@
 # Anotalk
 
-Anotalk - Chat anyone privately
+Anotalk - An anonymous chat mobile application with simple design and easy to destroy account.
 
 ## Features
 
@@ -18,7 +18,3 @@ npm install
 ```bash
 npm start
 ```
-
-## Contributing
-
-Contributions are welcome. Please open an issue or submit a pull request.
